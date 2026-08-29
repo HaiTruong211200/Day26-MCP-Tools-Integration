@@ -1,8 +1,0 @@
-HTTP/1.1 400 Bad Request
-date: Fri, 28 Aug 2026 08:09:58 GMT
-server: uvicorn
-content-type: application/json
-mcp-session-id: 120de13b9d314c3d86a6024571bbb77e
-content-length: 95
-
-{"jsonrpc":"2.0","id":null,"error":{"code":-32600,"message":"Bad Request: Missing session ID"}}

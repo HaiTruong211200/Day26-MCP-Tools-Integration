@@ -1,8 +1,0 @@
-HTTP/1.1 401 Unauthorized
-date: Fri, 28 Aug 2026 08:09:51 GMT
-server: uvicorn
-content-type: application/json
-content-length: 74
-www-authenticate: Bearer error="invalid_token", error_description="Authentication required", resource_metadata="http://127.0.0.1:8085/.well-known/oauth-protected-resource"
-
-{"error": "invalid_token", "error_description": "Authentication required"}
