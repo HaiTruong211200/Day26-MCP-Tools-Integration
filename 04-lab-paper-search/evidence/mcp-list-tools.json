@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "result": {
+    "meta": null,
+    "nextCursor": null,
+    "tools": [
+      {
+        "name": "search_papers",
+        "title": null,
+        "description": "Search arXiv papers by topic and return title, authors, abstract and links.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {
+            "query": {
+              "type": "string"
+            },
+            "limit": {
+              "default": 5,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "items": {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "x-fastmcp-wrap-result": true
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": {
+          "fastmcp": {
+            "tags": []
+          }
+        },
+        "execution": null
+      },
+      {
+        "name": "search_papers_advanced",
+        "title": null,
+        "description": "Advanced arXiv search with optional category and publication-year filters.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {
+            "query": {
+              "type": "string"
+            },
+            "limit": {
+              "default": 5,
+              "type": "integer"
+            },
+            "category": {
+              "default": "",
+              "type": "string"
+            },
+            "from_year": {
+              "default": 0,
+              "type": "integer"
+            },
+            "to_year": {
+              "default": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "items": {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "x-fastmcp-wrap-result": true
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": {
+          "fastmcp": {
+            "tags": []
+          }
+        },
+        "execution": null
+      },
+      {
+        "name": "get_paper_details",
+        "title": null,
+        "description": "Fetch the full abstract and metadata for one arXiv identifier or URL.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {
+            "arxiv_id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "arxiv_id"
+          ],
+          "type": "object"
+        },
+        "outputSchema": {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": {
+          "fastmcp": {
+            "tags": []
+          }
+        },
+        "execution": null
+      },
+      {
+        "name": "health_check",
+        "title": null,
+        "description": "Check that the research paper MCP server is running.",
+        "inputSchema": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "x-fastmcp-wrap-result": true
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": {
+          "fastmcp": {
+            "tags": []
+          }
+        },
+        "execution": null
+      }
+    ]
+  }
+}

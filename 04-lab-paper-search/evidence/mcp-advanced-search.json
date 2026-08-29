@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "result": {
+    "meta": {
+      "fastmcp": {
+        "wrap_result": true
+      }
+    },
+    "content": [],
+    "structuredContent": {
+      "result": []
+    },
+    "isError": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "ordered_steps": [
+    "initialize",
+    "read_resource:server://info",
+    "list_tools"
+  ],
+  "metadata": {
+    "meta": null,
+    "contents": [
+      {
+        "uri": "server://info",
+        "mimeType": "text/plain",
+        "meta": null,
+        "text": "{\"name\":\"research-papers\",\"version\":\"2.0.0\",\"source\":\"arXiv\",\"advanced_search\":true,\"paper_details\":true}"
+      }
+    ]
+  },
+  "available_tools": [
+    "search_papers",
+    "search_papers_advanced",
+    "get_paper_details",
+    "health_check"
+  ]
+}

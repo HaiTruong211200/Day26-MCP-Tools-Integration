@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "session_id": "81d39ca361124f33aed322eab1dc3ec9",
+  "result": {
+    "meta": null,
+    "protocolVersion": "2025-11-25",
+    "capabilities": {
+      "experimental": {},
+      "logging": {},
+      "prompts": {
+        "listChanged": true
+      },
+      "resources": {
+        "subscribe": false,
+        "listChanged": true
+      },
+      "tools": {
+        "listChanged": true
+      },
+      "completions": null,
+      "tasks": null,
+      "extensions": {
+        "io.modelcontextprotocol/ui": {}
+      }
+    },
+    "serverInfo": {
+      "name": "research-papers",
+      "title": null,
+      "version": "3.4.7",
+      "websiteUrl": null,
+      "icons": null
+    },
+    "instructions": null
+  }
+}

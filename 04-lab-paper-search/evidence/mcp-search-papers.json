@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "result": {
+    "meta": {
+      "fastmcp": {
+        "wrap_result": true
+      }
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "[{\"id\":\"2504.17720v2\",\"title\":\"Multilingual Performance Biases of Large Language Models in Education\",\"authors\":[\"Vansh Gupta\",\"Sankalan Pal Chowdhury\",\"Vilém Zouhar\",\"Donya Rooein\",\"Mrinmaya Sachan\"],\"published\":\"2025-04-24T16:32:31Z\",\"abstract\":\"Large language models (LLMs) are increasingly being adopted in educational settings. These applications expand beyond English, though current LLMs remain primarily English-centric. In this work, we ascertain if their use in education settings in non-English languages is warranted. We evaluated the performance of popular LLMs on four educational tasks: identifying student misconceptions, providing targeted feedback, interactive tutoring, and grading translations in eight languages (Mandarin, Hindi, Arabic, German, Farsi, Telugu, Ukrainian, Czech) in addition to English. We find that the performance on these tasks somewhat corresponds to the amount of language represented in training data, with lower-resource languages having poorer task performance. Although the models perform reasonably well in most languages, the frequent performance drop from English is significant. Thus, we recommend that practitioners first verify that the LLM works well in the target language for their educational task before deployment.\",\"categories\":[\"cs.CL\",\"cs.AI\"],\"pdf_url\":\"https://arxiv.org/pdf/2504.17720v2\"},{\"id\":\"2508.08386v1\",\"title\":\"CoDAE: Adapting Large Language Models for Education via Chain-of-Thought Data Augmentation\",\"authors\":[\"Shuzhou Yuan\",\"William LaCroix\",\"Hardik Ghoshal\",\"Ercong Nie\",\"Michael Färber\"],\"published\":\"2025-08-11T18:13:31Z\",\"abstract\":\"Large Language Models (LLMs) are increasingly employed as AI tutors due to their scalability and potential for personalized instruction. However, off-the-shelf LLMs often underperform in educational settings: they frequently reveal answers too readily, fail to adapt their responses to student uncertainty, and remain vulnerable to emotionally manipulative prompts. To address these challenges, we introduce CoDAE, a framework that adapts LLMs for educational use through Chain-of-Thought (CoT) data augmentation. We collect real-world dialogues between students and a ChatGPT-based tutor and enrich them using CoT prompting to promote step-by-step reasoning and pedagogically aligned guidance. Furthermore, we design targeted dialogue cases to explicitly mitigate three key limitations: over-compliance, low response adaptivity, and threat vulnerability. We fine-tune four open-source LLMs on different variants of the augmented datasets and evaluate them in simulated educational scenarios using both automatic metrics and LLM-as-a-judge assessments. Our results show that models fine-tuned with CoDAE deliver more pedagogically appropriate guidance, better support reasoning processes, and effectively resist premature answer disclosure.\",\"categories\":[\"cs.CL\"],\"pdf_url\":\"https://arxiv.org/pdf/2508.08386v1\"},{\"id\":\"2501.15022v1\",\"title\":\"Using Large Language Models for education managements in Vietnamese with low resources\",\"authors\":[\"Duc Do Minh\",\"Vinh Nguyen Van\",\"Thang Dam Cong\"],\"published\":\"2025-01-25T02:09:51Z\",\"abstract\":\"Large language models (LLMs), such as GPT-4, Gemini 1.5, Claude 3.5 Sonnet, and Llama3, have demonstrated significant advancements in various NLP tasks since the release of ChatGPT in 2022. Despite their success, fine-tuning and deploying LLMs remain computationally expensive, especially in resource-constrained environments. In this paper, we proposed VietEduFrame, a framework specifically designed to apply LLMs to educational management tasks in Vietnamese institutions. Our key contribution includes the development of a tailored dataset, derived from student education documents at Hanoi VNU, which addresses the unique challenges faced by educational systems with limited resources. Through extensive experiments, we show that our approach outperforms existing methods in terms of accuracy and efficiency, offering a promising solution for improving educational management in under-resourced environments. While our framework leverages synthetic data to supplement real-world examples, we discuss potential limitations regarding broader applicability and robustness in future implementations.\",\"categories\":[\"cs.CL\",\"cs.AI\"],\"pdf_url\":\"https://arxiv.org/pdf/2501.15022v1\"},{\"id\":\"2510.26422v1\",\"title\":\"OmniEduBench: A Comprehensive Chinese Benchmark for Evaluating Large Language Models in Education\",\"authors\":[\"Min Zhang\",\"Hao Chen\",\"Hao Chen\",\"Wenqi Zhang\",\"Didi Zhu\",\"Xin Lin\",\"Bo Jiang\",\"Aimin Zhou\",\"Fei Wu\",\"Kun Kuang\"],\"published\":\"2025-10-30T12:16:29Z\",\"abstract\":\"With the rapid development of large language models (LLMs), various LLM-based works have been widely applied in educational fields. However, most existing LLMs and their benchmarks focus primarily on the knowledge dimension, largely neglecting the evaluation of cultivation capabilities that are essential for real-world educational scenarios. Additionally, current benchmarks are often limited to a single subject or question type, lacking sufficient diversity. This issue is particularly prominent within the Chinese context. To address this gap, we introduce OmniEduBench, a comprehensive Chinese educational benchmark. OmniEduBench consists of 24.602K high-quality question-answer pairs. The data is meticulously divided into two core dimensions: the knowledge dimension and the cultivation dimension, which contain 18.121K and 6.481K entries, respectively. Each dimension is further subdivided into 6 fine-grained categories, covering a total of 61 different subjects (41 in the knowledge and 20 in the cultivation). Furthermore, the dataset features a rich variety of question formats, including 11 common exam question types, providing a solid foundation for comprehensively evaluating LLMs' capabilities in education. Extensive experiments on 11 mainstream open-source and closed-source LLMs reveal a clear performance gap. In the knowledge dimension, only Gemini-2.5 Pro surpassed 60\\\\% accuracy, while in the cultivation dimension, the best-performing model, QWQ, still trailed human intelligence by nearly 30\\\\%. These results highlight the substantial room for improvement and underscore the challenges of applying LLMs in education.\",\"categories\":[\"cs.CL\"],\"pdf_url\":\"https://arxiv.org/pdf/2510.26422v1\"},{\"id\":\"2405.13001v1\",\"title\":\"Large Language Models for Education: A Survey\",\"authors\":[\"Hanyi Xu\",\"Wensheng Gan\",\"Zhenlian Qi\",\"Jiayang Wu\",\"Philip S. Yu\"],\"published\":\"2024-05-12T01:50:01Z\",\"abstract\":\"Artificial intelligence (AI) has a profound impact on traditional education. In recent years, large language models (LLMs) have been increasingly used in various applications such as natural language processing, computer vision, speech recognition, and autonomous driving. LLMs have also been applied in many fields, including recommendation, finance, government, education, legal affairs, and finance. As powerful auxiliary tools, LLMs incorporate various technologies such as deep learning, pre-training, fine-tuning, and reinforcement learning. The use of LLMs for smart education (LLMEdu) has been a significant strategic direction for countries worldwide. While LLMs have shown great promise in improving teaching quality, changing education models, and modifying teacher roles, the technologies are still facing several challenges. In this paper, we conduct a systematic review of LLMEdu, focusing on current technologies, challenges, and future developments. We first summarize the current state of LLMEdu and then introduce the characteristics of LLMs and education, as well as the benefits of integrating LLMs into education. We also review the process of integrating LLMs into the education industry, as well as the introduction of related technologies. Finally, we discuss the challenges and problems faced by LLMEdu, as well as prospects for future optimization of LLMEdu.\",\"categories\":[\"cs.CL\",\"cs.AI\",\"cs.CY\"],\"pdf_url\":\"https://arxiv.org/pdf/2405.13001v1\"}]",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structuredContent": {
+      "result": [
+        {
+          "id": "2504.17720v2",
+          "title": "Multilingual Performance Biases of Large Language Models in Education",
+          "authors": [
+            "Vansh Gupta",
+            "Sankalan Pal Chowdhury",
+            "Vilém Zouhar",
+            "Donya Rooein",
+            "Mrinmaya Sachan"
+          ],
+          "published": "2025-04-24T16:32:31Z",
+          "abstract": "Large language models (LLMs) are increasingly being adopted in educational settings. These applications expand beyond English, though current LLMs remain primarily English-centric. In this work, we ascertain if their use in education settings in non-English languages is warranted. We evaluated the performance of popular LLMs on four educational tasks: identifying student misconceptions, providing targeted feedback, interactive tutoring, and grading translations in eight languages (Mandarin, Hindi, Arabic, German, Farsi, Telugu, Ukrainian, Czech) in addition to English. We find that the performance on these tasks somewhat corresponds to the amount of language represented in training data, with lower-resource languages having poorer task performance. Although the models perform reasonably well in most languages, the frequent performance drop from English is significant. Thus, we recommend that practitioners first verify that the LLM works well in the target language for their educational task before deployment.",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "pdf_url": "https://arxiv.org/pdf/2504.17720v2"
+        },
+        {
+          "id": "2508.08386v1",
+          "title": "CoDAE: Adapting Large Language Models for Education via Chain-of-Thought Data Augmentation",
+          "authors": [
+            "Shuzhou Yuan",
+            "William LaCroix",
+            "Hardik Ghoshal",
+            "Ercong Nie",
+            "Michael Färber"
+          ],
+          "published": "2025-08-11T18:13:31Z",
+          "abstract": "Large Language Models (LLMs) are increasingly employed as AI tutors due to their scalability and potential for personalized instruction. However, off-the-shelf LLMs often underperform in educational settings: they frequently reveal answers too readily, fail to adapt their responses to student uncertainty, and remain vulnerable to emotionally manipulative prompts. To address these challenges, we introduce CoDAE, a framework that adapts LLMs for educational use through Chain-of-Thought (CoT) data augmentation. We collect real-world dialogues between students and a ChatGPT-based tutor and enrich them using CoT prompting to promote step-by-step reasoning and pedagogically aligned guidance. Furthermore, we design targeted dialogue cases to explicitly mitigate three key limitations: over-compliance, low response adaptivity, and threat vulnerability. We fine-tune four open-source LLMs on different variants of the augmented datasets and evaluate them in simulated educational scenarios using both automatic metrics and LLM-as-a-judge assessments. Our results show that models fine-tuned with CoDAE deliver more pedagogically appropriate guidance, better support reasoning processes, and effectively resist premature answer disclosure.",
+          "categories": [
+            "cs.CL"
+          ],
+          "pdf_url": "https://arxiv.org/pdf/2508.08386v1"
+        },
+        {
+          "id": "2501.15022v1",
+          "title": "Using Large Language Models for education managements in Vietnamese with low resources",
+          "authors": [
+            "Duc Do Minh",
+            "Vinh Nguyen Van",
+            "Thang Dam Cong"
+          ],
+          "published": "2025-01-25T02:09:51Z",
+          "abstract": "Large language models (LLMs), such as GPT-4, Gemini 1.5, Claude 3.5 Sonnet, and Llama3, have demonstrated significant advancements in various NLP tasks since the release of ChatGPT in 2022. Despite their success, fine-tuning and deploying LLMs remain computationally expensive, especially in resource-constrained environments. In this paper, we proposed VietEduFrame, a framework specifically designed to apply LLMs to educational management tasks in Vietnamese institutions. Our key contribution includes the development of a tailored dataset, derived from student education documents at Hanoi VNU, which addresses the unique challenges faced by educational systems with limited resources. Through extensive experiments, we show that our approach outperforms existing methods in terms of accuracy and efficiency, offering a promising solution for improving educational management in under-resourced environments. While our framework leverages synthetic data to supplement real-world examples, we discuss potential limitations regarding broader applicability and robustness in future implementations.",
+          "categories": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "pdf_url": "https://arxiv.org/pdf/2501.15022v1"
+        },
+        {
+          "id": "2510.26422v1",
+          "title": "OmniEduBench: A Comprehensive Chinese Benchmark for Evaluating Large Language Models in Education",
+          "authors": [
+            "Min Zhang",
+            "Hao Chen",
+            "Hao Chen",
+            "Wenqi Zhang",
+            "Didi Zhu",
+            "Xin Lin",
+            "Bo Jiang",
+            "Aimin Zhou",
+            "Fei Wu",
+            "Kun Kuang"
+          ],
+          "published": "2025-10-30T12:16:29Z",
+          "abstract": "With the rapid development of large language models (LLMs), various LLM-based works have been widely applied in educational fields. However, most existing LLMs and their benchmarks focus primarily on the knowledge dimension, largely neglecting the evaluation of cultivation capabilities that are essential for real-world educational scenarios. Additionally, current benchmarks are often limited to a single subject or question type, lacking sufficient diversity. This issue is particularly prominent within the Chinese context. To address this gap, we introduce OmniEduBench, a comprehensive Chinese educational benchmark. OmniEduBench consists of 24.602K high-quality question-answer pairs. The data is meticulously divided into two core dimensions: the knowledge dimension and the cultivation dimension, which contain 18.121K and 6.481K entries, respectively. Each dimension is further subdivided into 6 fine-grained categories, covering a total of 61 different subjects (41 in the knowledge and 20 in the cultivation). Furthermore, the dataset features a rich variety of question formats, including 11 common exam question types, providing a solid foundation for comprehensively evaluating LLMs' capabilities in education. Extensive experiments on 11 mainstream open-source and closed-source LLMs reveal a clear performance gap. In the knowledge dimension, only Gemini-2.5 Pro surpassed 60\\% accuracy, while in the cultivation dimension, the best-performing model, QWQ, still trailed human intelligence by nearly 30\\%. These results highlight the substantial room for improvement and underscore the challenges of applying LLMs in education.",
+          "categories": [
+            "cs.CL"
+          ],
+          "pdf_url": "https://arxiv.org/pdf/2510.26422v1"
+        },
+        {
+          "id": "2405.13001v1",
+          "title": "Large Language Models for Education: A Survey",
+          "authors": [
+            "Hanyi Xu",
+            "Wensheng Gan",
+            "Zhenlian Qi",
+            "Jiayang Wu",
+            "Philip S. Yu"
+          ],
+          "published": "2024-05-12T01:50:01Z",
+          "abstract": "Artificial intelligence (AI) has a profound impact on traditional education. In recent years, large language models (LLMs) have been increasingly used in various applications such as natural language processing, computer vision, speech recognition, and autonomous driving. LLMs have also been applied in many fields, including recommendation, finance, government, education, legal affairs, and finance. As powerful auxiliary tools, LLMs incorporate various technologies such as deep learning, pre-training, fine-tuning, and reinforcement learning. The use of LLMs for smart education (LLMEdu) has been a significant strategic direction for countries worldwide. While LLMs have shown great promise in improving teaching quality, changing education models, and modifying teacher roles, the technologies are still facing several challenges. In this paper, we conduct a systematic review of LLMEdu, focusing on current technologies, challenges, and future developments. We first summarize the current state of LLMEdu and then introduce the characteristics of LLMs and education, as well as the benefits of integrating LLMs into education. We also review the process of integrating LLMs into the education industry, as well as the introduction of related technologies. Finally, we discuss the challenges and problems faced by LLMEdu, as well as prospects for future optimization of LLMEdu.",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.CY"
+          ],
+          "pdf_url": "https://arxiv.org/pdf/2405.13001v1"
+        }
+      ]
+    },
+    "isError": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "request": {
+    "url": "http://localhost:8085/mcp",
+    "authorization": "missing"
+  },
+  "expected_status": 401,
+  "actual_status": 401,
+  "passed": true,
+  "response_headers": {
+    "date": "Sat, 29 Aug 2026 03:13:49 GMT",
+    "server": "uvicorn",
+    "content-length": "61",
+    "content-type": "application/json"
+  },
+  "response_body": "{\"error\":\"invalid_token\",\"message\":\"Authentication required\"}"
+}

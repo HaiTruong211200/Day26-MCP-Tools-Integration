@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "result": {
+    "meta": null,
+    "contents": [
+      {
+        "uri": "server://info",
+        "mimeType": "text/plain",
+        "meta": null,
+        "text": "{\"name\":\"research-papers\",\"version\":\"2.0.0\",\"source\":\"arXiv\",\"advanced_search\":true,\"paper_details\":true}"
+      }
+    ]
+  }
+}
